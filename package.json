@@ -1,0 +1,24 @@
+{
+  "name": "race-apple",
+  "version": "1.0.0",
+  "description": "Plateforme e-commerce Race Apple (Sénégal) - Produits Apple neufs et d'occasion",
+  "private": true,
+  "scripts": {
+    "start:backend": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "db:init": "node backend/src/initDb.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "apple",
+    "senegal",
+    "vue3",
+    "express",
+    "postgresql",
+    "wave"
+  ],
+  "author": "Race Apple",
+  "license": "ISC"
+}

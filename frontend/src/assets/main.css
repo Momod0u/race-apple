@@ -1,0 +1,96 @@
+﻿/* ---------- Variables : couleurs, formes, ombres ---------- */
+:root {
+  --bleu: #1f6feb;
+  --bleu-fonce: #1757c0;
+  --bleu-nuit: #0b1f3a;
+  --bleu-clair: #eaf2ff;
+  --gris-clair: #f4f6fa;
+  --gris-bordure: #e2e8f0;
+  --gris-texte: #5b6b82;
+  --blanc: #ffffff;
+
+  /* option de bannière : dégradé pastel cyan / lavande / bleu ciel */
+    /* dégradés inspirés de ton image : cyan, bleu ciel, lavande */
+  --degrade: linear-gradient(135deg, #4fd3f4 0%, #a7c7fa 50%, #e9bdfb 100%);
+  --degrade-doux: linear-gradient(135deg, #c8f1fb 0%, #dbe6fc 50%, #f3e4fd 100%);
+
+  --rayon: 12px;
+  --ombre: 0 4px 16px rgba(11, 31, 58, 0.08);
+  --largeur-max: 1200px;
+}
+
+/* ---------- Reset de base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--bleu-nuit);
+  background: var(--blanc);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ---------- Classes réutilisables ---------- */
+
+/* conteneur centré, utilisé dans toutes les sections */
+.container {
+  width: 100%;
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  border-radius: var(--rayon);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.btn-primary {
+  background: var(--bleu);
+  color: var(--blanc);
+}
+
+.btn-primary:hover {
+  background: var(--bleu-fonce);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--bleu);
+  border-color: var(--bleu);
+}
+
+.btn-outline:hover {
+  background: var(--bleu-clair);
+}
